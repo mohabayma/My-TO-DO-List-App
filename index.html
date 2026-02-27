@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>To-Do List App</title>
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="todo-container">
+            <div class="add-task">
+                <input type="text" id="task-input" placeholder="Add a new task...">
+                <span class="plus" id="add-task-btn">+</span>
+            </div>
+            <div class="task-content">
+                <span class="no-tasks-message">No Tasks To Show</span>
+            </div>
+        </div>
+        <div class="stats-container">
+            <div class="task-stats">
+                <div class="tasks-count">
+                    Tasks <span>0</span>
+                </div>
+                <div class="tasks-completed">
+                    Completed <span>0</span>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button id="complete-all-btn" class="action-btn complete-btn">Complete All</button>
+                <button id="remove-all-btn" class="action-btn remove-btn">Remove All</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <footer class="app-footer">Created By : Mohab Ayman</footer>
+</body>
+</html>
